@@ -1,0 +1,78 @@
+<!-- SEÇÃO DE VÍDEOS - ADICIONE ESTE CÓDIGO AO index.html ONDE DESEJAR -->
+
+<section class="video-section">
+    <div class="container">
+        <h2 class="section-title">Conheça Nossos Serviços em Vídeo</h2>
+        <p style="text-align: center; color: #666; margin-bottom: 50px; font-size: 16px;">
+            Assista aos nossos vídeos e conheça melhor os benefícios de cada terapia
+        </p>
+        
+        <div class="videos-grid">
+            <!-- VÍDEO 1 - SUBSTITUA O VIDEO_ID_1 PELO ID REAL DO YOUTUBE -->
+            <div id="video-container-1" class="video-container">
+                <iframe 
+                    src="https://www.youtube.com/embed/VIDEO_ID_1" 
+                    allowfullscreen 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture">
+                </iframe>
+            </div>
+
+            <!-- VÍDEO 2 - SUBSTITUA O VIDEO_ID_2 PELO ID REAL DO YOUTUBE -->
+            <div id="video-container-2" class="video-container">
+                <iframe 
+                    src="https://www.youtube.com/embed/VIDEO_ID_2" 
+                    allowfullscreen 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture">
+                </iframe>
+            </div>
+
+            <!-- VÍDEO 3 - SUBSTITUA O VIDEO_ID_3 PELO ID REAL DO YOUTUBE -->
+            <div id="video-container-3" class="video-container">
+                <iframe 
+                    src="https://www.youtube.com/embed/VIDEO_ID_3" 
+                    allowfullscreen 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture">
+                </iframe>
+            </div>
+        </div>
+
+        <div style="margin-top: 50px; padding: 30px; background-color: #f5f5f5; border-radius: 8px; text-align: center;">
+            <h3 style="margin-bottom: 15px; color: #333;">Como Integrar Vídeos do YouTube</h3>
+            <p style="color: #666; line-height: 1.8;">
+                <strong>Passo 1:</strong> Acesse o vídeo no YouTube<br>
+                <strong>Passo 2:</strong> Clique em "Compartilhar" → "Incorporar"<br>
+                <strong>Passo 3:</strong> Copie o ID do vídeo (a parte após "embed/")<br>
+                <strong>Passo 4:</strong> Substitua "VIDEO_ID_1", "VIDEO_ID_2", etc. pelo ID real<br>
+                <br>
+                <strong>Exemplo:</strong> Se a URL é https://www.youtube.com/embed/dQw4w9WgXcQ<br>
+                O ID é: <code style="background: #ddd; padding: 5px; border-radius: 3px;">dQw4w9WgXcQ</code>
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- 
+    INSTRUÇÕES PARA ADICIONAR ESTA SEÇÃO AO SITE:
+    
+    1. Copie todo o código acima
+    2. Abra o arquivo index.html
+    3. Encontre uma seção onde deseja adicionar os vídeos (por exemplo, após a seção de depoimentos)
+    4. Cole o código
+    5. Substitua VIDEO_ID_1, VIDEO_ID_2, VIDEO_ID_3 pelos IDs reais dos seus vídeos do YouTube
+    
+    COMO OBTER O ID DO VÍDEO DO YOUTUBE:
+    - URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+    - ID: dQw4w9WgXcQ
+    
+    OU
+    
+    - URL: https://youtu.be/dQw4w9WgXcQ
+    - ID: dQw4w9WgXcQ
+    
+    FUNÇÃO JAVASCRIPT PARA ADICIONAR VÍDEOS DINAMICAMENTE:
+    
+    integrarVideo('https://www.youtube.com/watch?v=VIDEO_ID', 'video-container-1');
+    
+    Exemplo:
+    integrarVideo('https://www.youtube.com/watch?v=dQw4w9WgXcQ', 'video-container-1');
+-->

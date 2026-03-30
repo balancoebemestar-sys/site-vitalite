@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitalite Terapias | Massagem e Spa em Recreio dos Bandeirantes</title>
+    <meta name="description" content="Vitalite Terapias - Massagem relaxante, spa e terapias personalizadas em Recreio dos Bandeirantes, Rio de Janeiro.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- HEADER/NAVEGAÇÃO -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <img src="logo.png" alt="Vitalite Terapias" class="logo-img">
+                </div>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#inicio" class="nav-link">Início</a>
+                <a href="#servicos" class="nav-link">Serviços</a>
+                <a href="#sobre" class="nav-link">Sobre</a>
+                <a href="#agendamento" class="nav-link">Agendamento</a>
+                <a href="#depoimentos" class="nav-link">Depoimentos</a>
+                <a href="#contato" class="nav-link">Contato</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="https://wa.me/5521986164321" class="whatsapp-btn" target="_blank">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2 class="hero-title">Renove Seu Corpo e Alma</h2>
+            <p class="hero-subtitle">Terapias personalizadas para seu bem-estar</p>
+            <a href="#agendamento" class="cta-button cta-primary">Agendar Agora</a>
+        </div>
+        <div class="hero-background"></div>
+    </section>
+
+    <!-- DIFERENCIAIS -->
+    <section class="diferenciais">
+        <div class="container">
+            <h2 class="section-title">Nossos Diferenciais</h2>
+            <div class="diferenciais-grid">
+                <div class="diferencial-card">
+                    <div class="diferencial-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Terapeutas Certificados</h3>
+                    <p>Profissionais altamente qualificados e experientes em terapias holísticas</p>
+                </div>
+                <div class="diferencial-card">
+                    <div class="diferencial-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Ambiente Premium</h3>
+                    <p>Espaço aconchegante e sofisticado para seu máximo conforto</p>
+                </div>
+                <div class="diferencial-card">
+                    <div class="diferencial-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Atendimento Personalizado</h3>
+                    <p>Cuidados individuais adaptados às suas necessidades específicas</p>
+                </div>
+                <div class="diferencial-card">
+                    <div class="diferencial-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Horários Flexíveis</h3>
+                    <p>Agende no seu melhor horário, de segunda a sábado</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="servicos">
+        <div class="container">
+            <h2 class="section-title">Nossos Serviços</h2>
+            <div class="servicos-grid">
+                <div class="servico-card">
+                    <div class="servico-image" style="background: linear-gradient(135deg, #D4AF37 0%, #8B7500 100%);"></div>
+                    <div class="servico-content">
+                        <h3>Massagem Pedras Quentes</h3>
+                        <p class="servico-descricao">Terapia com Pedras Vulcânicas</p>
+                        <p class="servico-detalhes">Utiliza o calor das pedras vulcânicas para relaxar os músculos, aliviar dores e promover bem-estar profundo e equilíbrio energético.</p>
+                        <div class="servico-footer">
+                            <span class="preco">R$ 180</span>
+                            <button class="servico-btn" onclick="scrollToAgendamento()">Agendar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-image" style="background: linear-gradient(135deg, #CD853F 0%, #8B4513 100%);"></div>
+                    <div class="servico-content">
+                        <h3>Massagem Relaxante</h3>
+                        <p class="servico-descricao">Relaxamento Profundo</p>
+                        <p class="servico-detalhes">Massagem suave e envolvente que alivia tensões, melhora a circulação e promove relaxamento profundo. Ideal para renovar energias.</p>
+                        <div class="servico-footer">
+                            <span class="preco">R$ 180</span>
+                            <button class="servico-btn" onclick="scrollToAgendamento()">Agendar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-image" style="background: linear-gradient(135deg, #DAA520 0%, #B8860B 100%);"></div>
+                    <div class="servico-content">
+                        <h3>Massagem Modeladora</h3>
+                        <p class="servico-descricao">Tonificação e Definição</p>
+                        <p class="servico-detalhes">Massagem específica para tonificar, definir e melhorar a circulação. Ideal para quem busca resultados estéticos e funcionais.</p>
+                        <div class="servico-footer">
+                            <span class="preco">R$ 200</span>
+                            <button class="servico-btn" onclick="scrollToAgendamento()">Agendar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-image" style="background: linear-gradient(135deg, #B8860B 0%, #8B6914 100%);"></div>
+                    <div class="servico-content">
+                        <h3>Vital Drain</h3>
+                        <p class="servico-descricao">Drenagem Linfática</p>
+                        <p class="servico-detalhes">Técnica de drenagem que estimula o sistema linfático, reduz inchaço e promove desintoxicação natural do corpo.</p>
+                        <div class="servico-footer">
+                            <span class="preco">R$ 160</span>
+                            <button class="servico-btn" onclick="scrollToAgendamento()">Agendar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-image" style="background: linear-gradient(135deg, #DEB887 0%, #A0826D 100%);"></div>
+                    <div class="servico-content">
+                        <h3>Spa Day</h3>
+                        <p class="servico-descricao">Experiência Completa de Bem-estar</p>
+                        <p class="servico-detalhes">Um dia completo de cuidados: esfoliação, hidratação, massagem relaxante e tratamentos especiais. Puro conforto e bem-estar.</p>
+                        <div class="servico-footer">
+                            <span class="preco">R$ 140</span>
+                            <button class="servico-btn" onclick="scrollToAgendamento()">Agendar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-image" style="background: linear-gradient(135deg, #8B4513 0%, #654321 100%);"></div>
+                    <div class="servico-content">
+                        <h3>Ventosas</h3>
+                        <p class="servico-descricao">Terapia Tradicional Chinesa</p>
+                        <p class="servico-detalhes">Técnica milenar que utiliza ventosas para aliviar dores, melhorar circulação e promover alinhamento energético do corpo.</p>
+                        <div class="servico-footer">
+                            <span class="preco">R$ 220</span>
+                            <button class="servico-btn" onclick="scrollToAgendamento()">Agendar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-image" style="background: linear-gradient(135deg, #9370DB 0%, #6A5ACD 100%);"></div>
+                    <div class="servico-content">
+                        <h3>Shiatsu</h3>
+                        <p class="servico-descricao">Massagem Energética Japonesa</p>
+                        <p class="servico-detalhes">Técnica japonesa que trabalha os pontos de energia do corpo, promovendo equilíbrio, relaxamento e revitalização completa.</p>
+                        <div class="servico-footer">
+                            <span class="preco">R$ 250</span>
+                            <button class="servico-btn" onclick="scrollToAgendamento()">Agendar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-image" style="background: linear-gradient(135deg, #DC143C 0%, #8B0000 100%);"></div>
+                    <div class="servico-content">
+                        <h3>Pós Operatório</h3>
+                        <p class="servico-descricao">Recuperação e Reabilitação</p>
+                        <p class="servico-detalhes">Massagem especializada para recuperação pós-cirúrgica, redução de inchaço e aceleração do processo de cicatrização e bem-estar.</p>
+                        <div class="servico-footer">
+                            <span class="preco">R$ 250</span>
+                            <button class="servico-btn" onclick="scrollToAgendamento()">Agendar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-image" style="background: linear-gradient(135deg, #9370DB 0%, #6A5ACD 100%);"></div>
+                    <div class="servico-content">
+                        <h3>Shiatsu</h3>
+                        <p class="servico-descricao">Massagem Energética Japonesa</p>
+                        <p class="servico-detalhes">Técnica japonesa que trabalha os pontos de energia do corpo, promovendo equilíbrio, relaxamento e revitalização completa.</p>
+                        <div class="servico-footer">
+                            <span class="preco">R$ 250</span>
+                            <button class="servico-btn" onclick="scrollToAgendamento()">Agendar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-image" style="background: linear-gradient(135deg, #DC143C 0%, #8B0000 100%);"></div>
+                    <div class="servico-content">
+                        <h3>Pós Operatório</h3>
+                        <p class="servico-descricao">Recuperação e Reabilitação</p>
+                        <p class="servico-detalhes">Massagem especializada para recuperação pós-cirúrgica, redução de inchaço e aceleração do processo de cicatrização.</p>
+                        <div class="servico-footer">
+                            <span class="preco">R$ 250</span>
+                            <button class="servico-btn" onclick="scrollToAgendamento()">Agendar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-image" style="background: linear-gradient(135deg, #20B2AA 0%, #008B8B 100%);"></div>
+                    <div class="servico-content">
+                        <h3>Reflexologia Podal</h3>
+                        <p class="servico-descricao">Terapia dos Pés (40 min)</p>
+                        <p class="servico-detalhes">Técnica que estimula pontos reflexos nos pés, promovendo equilíbrio energético, relaxamento e melhora da saúde geral.</p>
+                        <div class="servico-footer">
+                            <span class="preco">R$ 140</span>
+                            <button class="servico-btn" onclick="scrollToAgendamento()">Agendar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section id="depoimentos" class="depoimentos">
+        <div class="container">
+            <h2 class="section-title">Depoimentos dos Clientes</h2>
+            <div class="depoimentos-grid">
+                <div class="depoimento-card">
+                    <div class="depoimento-header">
+                        <div class="cliente-foto">S.</div>
+                        <div class="cliente-info">
+                            <h4>Sandra</h4>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="depoimento-texto">"Uma experiência incrível, sai renovada e leve. Recomendo muito! O atendimento foi impecável."</p>
+                </div>
+
+                <div class="depoimento-card">
+                    <div class="depoimento-header">
+                        <div class="cliente-foto">C.</div>
+                        <div class="cliente-info">
+                            <h4>Carlos M.</h4>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="depoimento-texto">"Melhor spa da região, atendimento impecável. Voltarei com certeza! Muito profissional e acolhedor."</p>
+                </div>
+
+                <div class="depoimento-card">
+                    <div class="depoimento-header">
+                        <div class="cliente-foto">J.</div>
+                        <div class="cliente-info">
+                            <h4>Juliana R.</h4>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="depoimento-texto">"Relaxamento total, voltei com segurança! Ambiente perfeito, terapeutas atenciosos e profissionais."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VALES-PRESENTE -->
+    <section class="vales">
+        <div class="container">
+            <h2 class="section-title">Presenteie Bem-estar</h2>
+            <p class="vales-descricao">Ofereça a melhor experiência de relaxamento e bem-estar com nossos vales-presente</p>
+            <div class="vales-grid">
+                <div class="vale-card">
+                    <div class="vale-valor">R$ 150</div>
+                    <p class="vale-descricao">Vale Básico</p>
+                    <button class="cta-button" onclick="scrollToAgendamento()">Comprar</button>
+                </div>
+                <div class="vale-card">
+                    <div class="vale-valor">R$ 250</div>
+                    <p class="vale-descricao">Vale Intermediário</p>
+                    <button class="cta-button" onclick="scrollToAgendamento()">Comprar</button>
+                </div>
+                <div class="vale-card">
+                    <div class="vale-valor">R$ 350</div>
+                    <p class="vale-descricao">Vale Premium</p>
+                    <button class="cta-button" onclick="scrollToAgendamento()">Comprar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AGENDAMENTO -->
+    <section id="agendamento" class="agendamento">
+        <div class="container">
+            <h2 class="section-title">Agende Sua Sessão</h2>
+            <div class="agendamento-content">
+                <div class="agendamento-info">
+                    <h3>Pronto para se renovar?</h3>
+                    <p>Escolha o serviço e o horário que melhor se adequa à sua agenda. Nossos terapeutas estão prontos para oferecer a melhor experiência de bem-estar.</p>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>Localização</strong>
+                            <p>Rua Amaury Monteiro, 35 - Sala 210<br>Recreio dos Bandeirantes, Rio de Janeiro</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <strong>Telefone</strong>
+                            <p>(21) 98616-6782</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>Email</strong>
+                            <p>contato@vitaliteterapias.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="agendamento-form">
+                    <form id="formAgendamento">
+                        <div class="form-group">
+                            <label for="nome">Nome Completo</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="telefone">Telefone</label>
+                            <input type="tel" id="telefone" name="telefone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="servico">Serviço</label>
+                            <select id="servico" name="servico" required>
+                                <option value="">Selecione um serviço</option>
+                                <option value="massagem-pedras-quentes">Massagem Pedras Quentes - R$ 180</option>
+                                <option value="massagem-relaxante">Massagem Relaxante - R$ 180</option>
+                                <option value="massagem-modeladora">Massagem Modeladora - R$ 200</option>
+                                <option value="vital-drain">Vital Drain - R$ 160</option>
+                                <option value="spa-day">Spa Day - R$ 140</option>
+                                <option value="ventosas">Ventosas - R$ 220</option>
+                                <option value="shiatsu">Shiatsu - R$ 250</option>
+                                <option value="pos-operatorio">Pos Operatorio - R$ 250</option>
+                                <option value="reflexologia-podal">Reflexologia Podal - R$ 140</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="data">Data Preferida</label>
+                            <input type="date" id="data" name="data" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="horario">Horário</label>
+                            <select id="horario" name="horario" required>
+                                <option value="">Selecione um horário</option>
+                                <option value="09:00">09:00</option>
+                                <option value="10:00">10:00</option>
+                                <option value="11:00">11:00</option>
+                                <option value="14:00">14:00</option>
+                                <option value="15:00">15:00</option>
+                                <option value="16:00">16:00</option>
+                                <option value="17:00">17:00</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem (opcional)</label>
+                            <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="cta-button cta-primary">Confirmar Agendamento</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <h2 class="section-title">Sobre a Vitalite Terapias</h2>
+            <div class="sobre-content">
+                <div class="sobre-texto">
+                    <h3>Bem-estar como Missão</h3>
+                    <p>A Vitalite Terapias é um espaço dedicado ao bem-estar integral, oferecendo terapias personalizadas que combinam técnicas tradicionais com abordagens modernas de relaxamento e cura.</p>
+                    <p>Nossa equipe de terapeutas certificados trabalha com paixão para proporcionar experiências transformadoras que renovam corpo, mente e espírito.</p>
+                    <h4>Nossos Valores</h4>
+                    <ul class="valores-list">
+                        <li><strong>Qualidade:</strong> Excelência em cada atendimento</li>
+                        <li><strong>Profissionalismo:</strong> Terapeutas certificados e experientes</li>
+                        <li><strong>Acolhimento:</strong> Ambiente seguro e confortável</li>
+                        <li><strong>Inovação:</strong> Técnicas modernas de bem-estar</li>
+                    </ul>
+                </div>
+                <div class="sobre-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">500+</div>
+                        <p>Clientes Satisfeitos</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">5+</div>
+                        <p>Anos de Experiência</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">10+</div>
+                        <p>Terapeutas Certificados</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">98%</div>
+                        <p>Taxa de Satisfação</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO/FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Vitalite Terapias</h4>
+                    <p>Seu espaço de bem-estar e renovação</p>
+                    <div class="social-links">
+                        <a href="https://wa.me/5521986164321" target="_blank" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://youtube.com" target="_blank" title="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="https://tiktok.com" target="_blank" title="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Horários</h4>
+                    <p>Segunda a Sexta: 09:00 - 18:00<br>
+                    Sábado: 09:00 - 14:00<br>
+                    Domingo: Fechado</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>📍 Rua Amaury Monteiro, 35 - Sala 210<br>
+                    Recreio dos Bandeirantes<br>
+                    CEP: 22790-110<br>
+                    📞 (21) 98616-6782</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Vitalite Terapias. Todos os direitos reservados.</p>
+                <p>CNPJ: 36.843.208/0001-10</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÃO FLUTUANTE WHATSAPP -->
+    <a href="https://wa.me/5521986164321" class="whatsapp-float" target="_blank" title="Fale conosco no WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
